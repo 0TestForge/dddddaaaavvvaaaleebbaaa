@@ -1,0 +1,41 @@
+.hobby-detail-page {
+  background: white;
+  border-radius: 12px;
+  padding: 3rem;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.back-button {
+  display: inline-block;
+  padding: 0.5rem 1rem;
+  background-color: #6c757d;
+  color: white;
+  text-decoration: none;
+  border-radius: 6px;
+  font-weight: 500;
+  margin-bottom: 2rem;
+  transition: background-color 0.2s;
+}
+
+.back-button:hover {
+  background-color: #5a6268;
+}
+
+.hobby-detail-content {
+  text-align: center;
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+
+.hobby-detail-content h1 {
+  margin-bottom: 1.5rem;
+  color: #333;
+}
+
+.hobby-description {
+  color: #666;
+  line-height: 1.8;
+  font-size: 1.1rem;
+  text-align: left;
+}
